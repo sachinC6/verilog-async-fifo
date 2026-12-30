@@ -45,9 +45,14 @@ domains. Default size: 8 bits x 16 words.
 - `rtl/async_fifo.v`: design
 - `testbench/tb_async_fifo.v`: self-checking testbench
 
-## How to Run
-On EDA Playground, paste the design and testbench, select
-Icarus Verilog and click Run.
+## Quick start
+```bash
+git clone https://github.com/sachinC6/verilog-async-fifo.git
+cd verilog-async-fifo
+iverilog -g2012 -o sim.out rtl/async_fifo.v testbench/tb_async_fifo.v
+vvp sim.out
+```
+You can also paste both files into EDA Playground, select Icarus Verilog and click Run.
 
 ## Verification
 The testbench applies random reads and writes with 10 ns and 14 ns
